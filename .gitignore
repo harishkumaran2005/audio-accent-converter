@@ -1,0 +1,17 @@
+# Uploaded and output audio files
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Python cache & venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
